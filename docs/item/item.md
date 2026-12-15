@@ -276,7 +276,7 @@ item.addGuide(1, 500);
 
 // GuideOptions form: a vertical guide at 50%, red, pinned to the right edge.
 var opts = new GuideOptions();
-opts.orientation = GuideOrientationType.VERTICAL;
+opts.orientationType = GuideOrientationType.VERTICAL;
 opts.position = 50;
 opts.positionType = GuidePositionType.PERCENTAGE;
 opts.color = [1, 0, 0];
