@@ -714,7 +714,7 @@ Creates and returns a new FootageItem object from the file, and adds it to the p
 #### Example
 
 ```javascript
-app.project.importFile(new ImportOptions(new File("sample.psd"));
+app.project.importFile(new ImportOptions(new File("sample.psd")));
 ```
 
 ---
