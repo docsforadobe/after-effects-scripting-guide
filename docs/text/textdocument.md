@@ -1381,7 +1381,7 @@ If you change this value, it will set all characters in the Text layer to the sp
 
 #### Type
 
-Floating-point value; read/write.
+Integer; read/write.
 
 ---
 
