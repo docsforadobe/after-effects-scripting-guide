@@ -13,7 +13,7 @@ A configuration object passed to [Item.addGuide()](../item/item.md#itemaddguide)
 
 ```javascript
 var opts = new GuideOptions();
-opts.orientation = GuideOrientationType.VERTICAL;
+opts.orientationType = GuideOrientationType.VERTICAL;
 opts.position = 50;
 opts.positionType = GuidePositionType.PERCENTAGE;
 opts.color = [1.0, 0.0, 1.0];   // magenta
@@ -25,9 +25,9 @@ app.project.item(1).addGuide(opts);
 
 ## Attributes
 
-### GuideOptions.orientation
+### GuideOptions.orientationType
 
-`guideOptions.orientation`
+`guideOptions.orientationType`
 
 #### Description
 
@@ -97,7 +97,7 @@ Boolean; read/write.
 
 ## GuideOrientationType
 
-The orientation of a guide, used by [GuideOptions.orientation](#guideoptionsorientation) and the [Item.guides](../item/item.md#itemguides) / [Layer.guides](../layer/layer.md#layerguides) properties.
+The orientation of a guide, used by [GuideOptions.orientationType](#guideoptionsorientationtype) and the [Item.guides](../item/item.md#itemguides) / [Layer.guides](../layer/layer.md#layerguides) properties.
 
 | Value                             | Description          |
 | --------------------------------- | -------------------- |
