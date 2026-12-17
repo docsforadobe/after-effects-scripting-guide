@@ -21,7 +21,7 @@
       
       
       <link rel="icon" href="../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
     
     
       
@@ -61,7 +61,7 @@
     
       <link rel="stylesheet" href="../../docs/_global/css/global-syntax-highlight.css">
     
-    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
@@ -3089,7 +3089,7 @@ So if you delete all the text in the <a href="../textdocument/">TextDocument obj
 <p>Note that if the <a href="../textdocument/">TextDocument object</a> length changes, the character range could become valid again.</p>
 <p>As a convenience, the function <a href="#composedlinerangecharacterrange">ComposedLineRange.characterRange()</a> can be invoked which will return a <a href="../characterrange/">CharacterRange object</a> instance initialized from <a href="#composedlinerangecharacterstart">characterStart</a> and <a href="#composedlinerangecharacterend">characterEnd</a>.
 This instance becomes independent of the ComposedLineRange instance it came from so subsequent changes to the ComposedLineRange limits are not communicated to the <a href="../characterrange/">CharacterRange object</a> instance.</p>
-<p>For performance reasons, when accessing multiple attributes it is adviseable to retrieve the <a href="../characterrange/">CharacterRange object</a> once and re-use it rather than create a new one each time.</p>
+<p>For performance reasons, when accessing multiple attributes it is advisable to retrieve the <a href="../characterrange/">CharacterRange object</a> once and re-use it rather than create a new one each time.</p>
 <h4 id="examples">Examples<a class="headerlink" href="#examples" title="Permanent link">&para;</a></h4>
 <p>This changes the fill color to red of the first composed line in the TextDocument, and set the rest of the lines to color blue.</p>
 <div class="language-javascript highlight"><pre><span></span><code><span id="__span-0-1"><span class="kd">var</span><span class="w"> </span><span class="nx">textDocument</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">app</span><span class="p">.</span><span class="nx">project</span><span class="p">.</span><span class="nx">item</span><span class="p">(</span><span class="nx">index</span><span class="p">).</span><span class="nx">layer</span><span class="p">(</span><span class="nx">index</span><span class="p">).</span><span class="nx">property</span><span class="p">(</span><span class="s2">"Source Text"</span><span class="p">).</span><span class="nx">value</span><span class="p">;</span>
@@ -3166,7 +3166,7 @@ This instance becomes independent of the ComposedLineRange instance it came from
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="February 5, 2025 16:50:32 UTC">February 5, 2025</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 17, 2026 21:14:58 UTC">December 17, 2026</span>
   </span>
 
     

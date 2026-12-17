@@ -17,7 +17,7 @@
       
       
       <link rel="icon" href="../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
     
     
       
@@ -57,7 +57,7 @@
     
       <link rel="stylesheet" href="../docs/_global/css/global-syntax-highlight.css">
     
-    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
@@ -5449,7 +5449,7 @@
 <h3 aria-level="4" id="general-globals-timetocurrentformat">timeToCurrentFormat()<a class="headerlink" href="#general-globals-timetocurrentformat" title="Permanent link">&para;</a></h3>
 <p><code>timeToCurrentFormat(time, fps[, isDuration])</code></p>
 <h4 aria-level="5" id="general-globals-description_6">Description<a class="headerlink" href="#general-globals-description_6" title="Permanent link">&para;</a></h4>
-<p>Converts a numeric time value (a number of seconds) to a frame time value; that is, a formatted string thatshows which frame corresponds to that time, at the specified rate. For example, if the time is 0.5 seconds, andthe frame rate is 24 fps, the frame would be 0:00:12 (when the project is set to display as timecode). If the framerate is 30 fps, the frame would be 0:00:15. The format of the timecode string is determined by a project setting. If the time is a duration, the frames are counted from 0. Otherwise, the frames are counted from the project's starting frame (see <a href="#general-project-projectdisplaystartframe">Project displayStartFrame</a> attribute).</p>
+<p>Converts a numeric time value (a number of seconds) to a frame time value; that is, a formatted string that shows which frame corresponds to that time, at the specified rate. For example, if the time is 0.5 seconds, and the frame rate is 24 fps, the frame would be 0:00:12 (when the project is set to display as timecode). If the framerate is 30 fps, the frame would be 0:00:15. The format of the timecode string is determined by a project setting. If the time is a duration, the frames are counted from 0. Otherwise, the frames are counted from the project's starting frame (see <a href="#general-project-projectdisplaystartframe">Project displayStartFrame</a> attribute).</p>
 <h4 aria-level="5" id="general-globals-parameters_4">Parameters<a class="headerlink" href="#general-globals-parameters_4" title="Permanent link">&para;</a></h4>
 <table>
 <thead>
@@ -15417,7 +15417,7 @@ This is exposed in the UI as a checkbox in the lower right corner of the Render 
 <h3 aria-level="4" id="renderqueue-outputmodule-outputmodulesaveastemplate">OutputModule.saveAsTemplate()<a class="headerlink" href="#renderqueue-outputmodule-outputmodulesaveastemplate" title="Permanent link">&para;</a></h3>
 <p><code>app.project.renderQueue.item(index).outputModule(index).saveAsTemplate(name)</code></p>
 <h4 aria-level="5" id="renderqueue-outputmodule-description_10">Description<a class="headerlink" href="#renderqueue-outputmodule-description_10" title="Permanent link">&para;</a></h4>
-<p>Saves this output module as a template and adds it to the te mpl ate s array.</p>
+<p>Saves this output module as a template and adds it to the templates array.</p>
 <h4 aria-level="5" id="renderqueue-outputmodule-parameters_2">Parameters<a class="headerlink" href="#renderqueue-outputmodule-parameters_2" title="Permanent link">&para;</a></h4>
 <table>
 <thead>
@@ -15786,7 +15786,7 @@ This is exposed in the UI as a checkbox in the lower right corner of the Render 
 <p>Unlike the <a href="#text-textdocument">TextDocument object</a>, which looks at only the first character when returning character attributes, here the character range can span zero or more characters. As a consequence, two or more characters <em>may not have the same attribute value</em> and this mixed state will be signaled by returning <code>undefined</code>.</p>
 <ul>
 <li>The <a href="#text-characterrange-characterrangecharacterstart">characterStart</a> attribute is the first character index of the range.</li>
-<li>The <a href="#text-characterrange-characterrangecharacterend">characterEnd</a> attribue will report the (last + 1) character index of the range, such that (<a href="#text-characterrange-characterrangecharacterend">characterEnd</a> - <a href="#text-characterrange-characterrangecharacterstart">characterStart</a>) represents the number of characters in the range.</li>
+<li>The <a href="#text-characterrange-characterrangecharacterend">characterEnd</a> attribute will report the (last + 1) character index of the range, such that (<a href="#text-characterrange-characterrangecharacterend">characterEnd</a> - <a href="#text-characterrange-characterrangecharacterstart">characterStart</a>) represents the number of characters in the range.</li>
 </ul>
 <p>It is acceptable for most attributes for the effective range to be zero - otherwise known as an insertion point.</p>
 <p>When accessed, the CharacterRange object will check that <a href="#text-characterrange-characterrangecharacterstart">characterStart</a> and effective <a href="#text-characterrange-characterrangecharacterend">characterEnd</a> of the range remains valid for the current span of the related <a href="#text-textdocument">TextDocument object</a>. This is the same rule as applied when the CharacterRange was created, but because the length of the related <a href="#text-textdocument">TextDocument object</a> can change through the addition or removal of characters, the <a href="#text-characterrange-characterrangecharacterstart">characterStart</a> and effective <a href="#text-characterrange-characterrangecharacterend">characterEnd</a> may no longer be valid. In this situation an exception will be thrown on access, either read or write. The <a href="#text-characterrange-characterrangeisrangevalid">isRangeValid</a> attribute will return <code>false</code> if the effective range is no longer valid.</p>
@@ -15994,7 +15994,7 @@ So if you delete all the text in the <a href="#text-textdocument">TextDocument o
 <p>Note that if the <a href="#text-textdocument">TextDocument object</a> length changes, the character range could become valid again.</p>
 <p>As a convenience, the function <a href="#text-composedlinerange-composedlinerangecharacterrange">ComposedLineRange.characterRange()</a> can be invoked which will return a <a href="#text-characterrange">CharacterRange object</a> instance initialized from <a href="#text-composedlinerange-composedlinerangecharacterstart">characterStart</a> and <a href="#text-composedlinerange-composedlinerangecharacterend">characterEnd</a>.
 This instance becomes independent of the ComposedLineRange instance it came from so subsequent changes to the ComposedLineRange limits are not communicated to the <a href="#text-characterrange">CharacterRange object</a> instance.</p>
-<p>For performance reasons, when accessing multiple attributes it is adviseable to retrieve the <a href="#text-characterrange">CharacterRange object</a> once and re-use it rather than create a new one each time.</p>
+<p>For performance reasons, when accessing multiple attributes it is advisable to retrieve the <a href="#text-characterrange">CharacterRange object</a> once and re-use it rather than create a new one each time.</p>
 <h4 aria-level="5" id="text-composedlinerange-examples">Examples<a class="headerlink" href="#text-composedlinerange-examples" title="Permanent link">&para;</a></h4>
 <p>This changes the fill color to red of the first composed line in the TextDocument, and set the rest of the lines to color blue.</p>
 <div class="language-javascript highlight" id="text-composedlinerange-__highlight_1"><pre><span></span><code><span id="text-composedlinerange-__span-0-1"><span class="kd">var</span><span class="w"> </span><span class="nx">textDocument</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">app</span><span class="p">.</span><span class="nx">project</span><span class="p">.</span><span class="nx">item</span><span class="p">(</span><span class="nx">index</span><span class="p">).</span><span class="nx">layer</span><span class="p">(</span><span class="nx">index</span><span class="p">).</span><span class="nx">property</span><span class="p">(</span><span class="s2">"Source Text"</span><span class="p">).</span><span class="nx">value</span><span class="p">;</span>
@@ -16618,7 +16618,7 @@ Each object is composed of the axis <code>name</code>, <code>tag</code>, <code>m
 </div>
 <h4 aria-level="5" id="text-fontsobject-description_10">Description<a class="headerlink" href="#text-fontsobject-description_10" title="Permanent link">&para;</a></h4>
 <p>This function will return an array of generic objects describing the number of characters in the range and the <code>CTScript</code> enum assigned to them. See <a href="#text-fontobject-fontobjectwritingscripts">FontObject.writingScripts</a> for a full list of <code>CTScript</code> enumerated values.</p>
-<p>If a character is deemed to be included in one or more <code>CTScript</code> values, the value specfied in the second argument <code>preferredCTScript</code> will break the tie.</p>
+<p>If a character is deemed to be included in one or more <code>CTScript</code> values, the value specified in the second argument <code>preferredCTScript</code> will break the tie.</p>
 <div class="language-javascript highlight" id="text-fontsobject-__highlight_4"><pre><span></span><code><span id="text-fontsobject-__span-3-1"><span class="kd">var</span><span class="w"> </span><span class="nx">scriptsV</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">app</span><span class="p">.</span><span class="nx">fonts</span><span class="p">.</span><span class="nx">getCTScriptForString</span><span class="p">(</span><span class="s2">"ABヂ"</span><span class="p">,</span><span class="w"> </span><span class="nx">CTScript</span><span class="p">.</span><span class="nx">CT_ROMAN_SCRIPT</span><span class="p">);</span>
 </span><span id="text-fontsobject-__span-3-2"><span class="kd">var</span><span class="w"> </span><span class="nx">str</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"[0] chars:"</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="nx">scriptsV</span><span class="p">[</span><span class="mf">0</span><span class="p">].</span><span class="nx">chars</span><span class="w"> </span><span class="o">+</span><span class="w">   </span><span class="c1">// 2</span>
 </span><span id="text-fontsobject-__span-3-3"><span class="w">            </span><span class="s2">" ctScript:"</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="nx">getEnumAsString</span><span class="p">(</span><span class="nx">scriptsV</span><span class="p">[</span><span class="mf">0</span><span class="p">].</span><span class="nx">ctScript</span><span class="p">)</span><span class="w"> </span><span class="o">+</span>
@@ -16828,7 +16828,7 @@ In this situation it will attempt to map the character to a <code>CTScript</code
 and then use this default mapping to select an alternate font which may have a glyph
 for the character.</p>
 <p>Variable fonts are not acceptable as defaults and will result in an exception being thrown.</p>
-<p>There is no requirement that the specfied font has glyphs for any or all of the characters
+<p>There is no requirement that the specified font has glyphs for any or all of the characters
 mapped to the <code>CTScript</code>.</p>
 <p>This mechanism is also used with text and fonts in Scripting thus providing a way
 to expose which fonts will be used for which <code>CTScript</code> values (see <a href="#text-fontsobject-fontsobjectgetdefaultfontforctscript">FontsObject.getDefaultFontForCTScript()</a>).</p>
@@ -16863,7 +16863,7 @@ to expose which fonts will be used for which <code>CTScript</code> values (see <
 <h4 aria-level="5" id="text-fontsobject-returns_6">Returns<a class="headerlink" href="#text-fontsobject-returns_6" title="Permanent link">&para;</a></h4>
 <p>Boolean; One of:</p>
 <ul>
-<li><code>false</code> if the specfied mapping is the same the current one.</li>
+<li><code>false</code> if the specified mapping is the same the current one.</li>
 <li><code>true</code> if the specified mapping is different from the current one.</li>
 </ul></section><section class="print-page" id="text-paragraphrange" heading-number="9.5"><h1 aria-level="2" id="text-paragraphrange-paragraphrange-object">ParagraphRange object<a class="headerlink" href="#text-paragraphrange-paragraphrange-object" title="Permanent link">&para;</a></h1>
 <p><code>app.project.item(index).layer(index).text.sourceText.value.paragraphRange(paragraphIndexStart, [signedParagraphIndexEnd])</code></p>
@@ -16882,7 +16882,7 @@ to expose which fonts will be used for which <code>CTScript</code> values (see <
 <p>Note that if the <a href="#text-textdocument">TextDocument object</a> length changes, the character range could become valid again.</p>
 <p>As a convenience, the function <a href="#text-paragraphrange-paragraphrangecharacterrange">ParagraphRange.characterRange()</a> can be invoked which will return a <a href="#text-characterrange">CharacterRange object</a> instance initialized from <a href="#text-paragraphrange-paragraphrangecharacterstart">characterStart</a> and <a href="#text-paragraphrange-paragraphrangecharacterend">characterEnd</a>.
 This instance becomes independent of the ParagraphRange instance it came from so subsequent changes to the ParagraphRange limits are not communicated to the <a href="#text-characterrange">CharacterRange object</a> instance.</p>
-<p>For performance reasons, when accessing multiple attributes it is adviseable to retrieve the <a href="#text-characterrange">CharacterRange object</a> once and re-use it rather than create a new one each time.</p>
+<p>For performance reasons, when accessing multiple attributes it is advisable to retrieve the <a href="#text-characterrange">CharacterRange object</a> once and re-use it rather than create a new one each time.</p>
 <h4 aria-level="5" id="text-paragraphrange-examples">Examples<a class="headerlink" href="#text-paragraphrange-examples" title="Permanent link">&para;</a></h4>
 <p>This increases the font size of the first paragraph in the TextDocument, and set the rest of the paragraphs to fontSize 40.</p>
 <div class="language-javascript highlight" id="text-paragraphrange-__highlight_1"><pre><span></span><code><span id="text-paragraphrange-__span-0-1"><span class="kd">var</span><span class="w"> </span><span class="nx">textDocument</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">app</span><span class="p">.</span><span class="nx">project</span><span class="p">.</span><span class="nx">item</span><span class="p">(</span><span class="nx">index</span><span class="p">).</span><span class="nx">layer</span><span class="p">(</span><span class="nx">index</span><span class="p">).</span><span class="nx">property</span><span class="p">(</span><span class="s2">"Source Text"</span><span class="p">).</span><span class="nx">value</span><span class="p">;</span>
@@ -17279,7 +17279,7 @@ The box only grows down.</p>
 <h4 aria-level="5" id="text-textdocument-description_20">Description<a class="headerlink" href="#text-textdocument-description_20" title="Permanent link">&para;</a></h4>
 <p>The Text layer's paragraph composer engine option. By default new Text layers will use the <code>ComposerEngine.UNIVERSAL_TYPE_ENGINE</code>; the other enum value will only be encountered in projects created before the Universal Type Engine engine (formerly known as the South Asian and Middle Eastern engine) became the default in <a href="https://helpx.adobe.com/after-effects/using/whats-new/2022-1.html">After Effects 22.1.1</a>.</p>
 <p>If this attribute has a mixed value, it will be read as <code>undefined</code>.</p>
-<p>This attrribute is read-write, but an exception will be thrown if any enum value other than <code>ComposerEngine.UNIVERSAL_TYPE_ENGINE</code> is written.</p>
+<p>This attribute is read-write, but an exception will be thrown if any enum value other than <code>ComposerEngine.UNIVERSAL_TYPE_ENGINE</code> is written.</p>
 <p>In effect, you can change an older document from <code>ComposerEngine.LATIN_CJK_ENGINE</code> to <code>ComposerEngine.UNIVERSAL_TYPE_ENGINE</code>, but not the reverse.</p>
 <div class="admonition warning">
 <p class="admonition-title">Warning</p>
@@ -17937,7 +17937,7 @@ The Font instance returned in the case of duplicate PostScript names will be the
 </div>
 <p>If you change this value, it will set all characters in the Text layer to the specified setting.</p>
 <h4 aria-level="5" id="text-textdocument-type_58">Type<a class="headerlink" href="#text-textdocument-type_58" title="Permanent link">&para;</a></h4>
-<p>Floating-point value; read/write.</p>
+<p>Integer; read/write.</p>
 <hr />
 <h3 aria-level="4" id="text-textdocument-textdocumenttsume">TextDocument.tsume<a class="headerlink" href="#text-textdocument-textdocumenttsume" title="Permanent link">&para;</a></h3>
 <p><code>textDocument.tsume</code></p>
@@ -19198,7 +19198,7 @@ If set to -1, then the <a href="#text-paragraphrange">ParagraphRange object</a> 
 <p class="admonition-title">Tip</p>
 <ul>
 <li>These values aren't shared between versions of AE; each new install brings new settings files, and so these prefs won't carry over.</li>
-<li>Internally, all saved settings have their section name preprended with <code>"Settings_"</code></li>
+<li>Internally, all saved settings have their section name prepended with <code>"Settings_"</code></li>
 <li>If you're looking to get or set internal AE preferences, see <a href="#other-preferences">Preferences object</a></li>
 </ul>
 </div>
