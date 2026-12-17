@@ -198,7 +198,7 @@ Nothing.
 
 #### Description
 
-Saves this output module as a template and adds it to the te mpl ate s array.
+Saves this output module as a template and adds it to the templates array.
 
 #### Parameters
 
