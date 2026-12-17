@@ -24,7 +24,7 @@ Note that if the [TextDocument object](textdocument.md) length changes, the char
 As a convenience, the function [ComposedLineRange.characterRange()](#composedlinerangecharacterrange) can be invoked which will return a [CharacterRange object](characterrange.md) instance initialized from [characterStart](#composedlinerangecharacterstart) and [characterEnd](#composedlinerangecharacterend).
 This instance becomes independent of the ComposedLineRange instance it came from so subsequent changes to the ComposedLineRange limits are not communicated to the [CharacterRange object](characterrange.md) instance.
 
-For performance reasons, when accessing multiple attributes it is adviseable to retrieve the [CharacterRange object](characterrange.md) once and re-use it rather than create a new one each time.
+For performance reasons, when accessing multiple attributes it is advisable to retrieve the [CharacterRange object](characterrange.md) once and re-use it rather than create a new one each time.
 
 #### Examples
 
